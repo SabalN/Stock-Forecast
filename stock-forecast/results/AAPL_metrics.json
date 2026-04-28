@@ -1,0 +1,79 @@
+{
+  "single_window": {
+    "ticker": "AAPL",
+    "lookback_days": 180,
+    "forecast_days": 30,
+    "train_mae": 35.514781317666476,
+    "train_rmse": 45.12550275555596,
+    "train_r2": 0.9310198443327954,
+    "slope_per_day_usd": 3.1905404684335665,
+    "implied_annual_return_pct": 147.47899219824635,
+    "forecast_start_price": 1126.2681416582493,
+    "forecast_end_price": 1218.7938152428228,
+    "current_price": 1022.675740116166,
+    "plot_path": "/home/claude/repos/stock-forecast/results/AAPL_forecast.png"
+  },
+  "walk_forward": {
+    "n_folds": 6,
+    "mean_mae": 100.58111820405321,
+    "mean_rmse": 106.65976014181088,
+    "mean_rmse_pct": 13.441920031918997,
+    "direction_accuracy": 0.16666666666666666,
+    "folds": [
+      {
+        "fold": 1,
+        "train_period": "2024-12-09 \u2192 2025-08-15",
+        "test_period": "2025-08-18 \u2192 2025-09-26",
+        "mae": 20.684142131502348,
+        "rmse": 26.607058632869197,
+        "rmse_pct_of_price": 4.910766959803507,
+        "direction_correct": true
+      },
+      {
+        "fold": 2,
+        "train_period": "2025-01-20 \u2192 2025-09-26",
+        "test_period": "2025-09-29 \u2192 2025-11-07",
+        "mae": 108.75610696135882,
+        "rmse": 111.62776605650538,
+        "rmse_pct_of_price": 17.59972167067604,
+        "direction_correct": false
+      },
+      {
+        "fold": 3,
+        "train_period": "2025-03-03 \u2192 2025-11-07",
+        "test_period": "2025-11-10 \u2192 2025-12-19",
+        "mae": 154.10583808705047,
+        "rmse": 158.38051880502567,
+        "rmse_pct_of_price": 21.741386277567937,
+        "direction_correct": false
+      },
+      {
+        "fold": 4,
+        "train_period": "2025-04-14 \u2192 2025-12-19",
+        "test_period": "2025-12-22 \u2192 2026-01-30",
+        "mae": 112.97505740962588,
+        "rmse": 126.6180296855564,
+        "rmse_pct_of_price": 15.231002033436312,
+        "direction_correct": false
+      },
+      {
+        "fold": 5,
+        "train_period": "2025-05-26 \u2192 2026-01-30",
+        "test_period": "2026-02-02 \u2192 2026-03-13",
+        "mae": 110.8586596685286,
+        "rmse": 114.90142815373089,
+        "rmse_pct_of_price": 11.619013825761632,
+        "direction_correct": false
+      },
+      {
+        "fold": 6,
+        "train_period": "2025-07-07 \u2192 2026-03-13",
+        "test_period": "2026-03-16 \u2192 2026-04-24",
+        "mae": 96.10690496625311,
+        "rmse": 101.82375951717779,
+        "rmse_pct_of_price": 9.549629424268552,
+        "direction_correct": false
+      }
+    ]
+  }
+}
